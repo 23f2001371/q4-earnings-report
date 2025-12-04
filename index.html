@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Q4 Earnings Report – Interactive RevealJS Deck</title>
+  <meta name="description" content="Quarterly earnings report with modern RevealJS features">
+  <meta name="author" content="Technical Consultant – Financial Division">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Reveal.js core CSS -->
+  <link rel="stylesheet" href="dist/reveal.css">
+  <link rel="stylesheet" href="dist/theme/black.css" id="theme">
+
+  <!-- Code syntax highlighting -->
+  <link rel="stylesheet" href="plugin/highlight/monokai.css">
+</head>
+
+<body>
+<div class="reveal">
+  <div class="slides">
+
+    <!-- Title Slide -->
+    <section>
+      <h1>Quarterly Earnings Report (Q4)</h1>
+      <h3>Interactive Technical Presentation</h3>
+      <p><strong>Presented by:</strong> Technical Consultant</p>
+      <p><strong>Email:</strong> <a href="mailto:23f2001371@ds.study.iitm.ac.in">23f2001371@ds.study.iitm.ac.in</a></p>
+      <aside class="notes">
+        Greet the audience and mention that this presentation uses RevealJS with code, math, and interactive elements.
+      </aside>
+    </section>
+
+    <!-- Markdown Slide -->
+    <section data-markdown>
+      <script type="text/template">
+## Executive Summary (Markdown Slide)
+
+- **Revenue Growth:** 12% Year-over-Year  
+- **Net Income:** ₹2,345 Cr  
+- **EPS:** ₹18.40  
+- **Key Growth Drivers:**
+  - Expansion in retail lending  
+  - Improved cost-to-income ratio  
+  - Digital transaction surge  
+
+_Email contact: 23f2001371@ds.study.iitm.ac.in_
+      </script>
+      <aside class="notes">
+        Keep this slide high-level. Focus on performance improvement and digital growth.
+      </aside>
+    </section>
+
+    <!-- Fragments Slide -->
+    <section>
+      <h2>Revenue Mix Breakdown</h2>
+      <ul>
+        <li class="fragment fade-in">Retail Banking – 40%</li>
+        <li class="fragment fade-in">Corporate Banking – 35%</li>
+        <li class="fragment fade-in">Wealth Management – 15%</li>
+        <li class="fragment fade-in">FinTech Partnerships – 10%</li>
+      </ul>
+      <aside class="notes">
+        Discuss how diversification minimizes risk and stabilizes returns.
+      </aside>
+    </section>
+
+    <!-- Financial Formulas (MathJax) -->
+    <section>
+      <h2>Financial Metrics</h2>
+      <p>Return on Equity (ROE):</p>
+      <p>\[
+        ROE = \frac{\text{Net Income}}{\text{Average Shareholders' Equity}}
+      \]</p>
+
+      <p class="fragment fade-in">Compound Annual Growth Rate (CAGR):</p>
+      <p class="fragment fade-in">\[
+        CAGR = \left( \frac{V_f}{V_i} \right)^{\frac{1}{n}} - 1
+      \]</p>
+
+      <aside class="notes">
+        Explain that ROE measures profitability and CAGR measures long-term performance.
+      </aside>
+    </section>
+
+    <!-- Code Sample -->
+    <section>
+      <h2>Data Pipeline Example</h2>
+      <pre><code class="language-python">
+import pandas as pd
+
+def compute_eps(df):
+    """Compute Earnings Per Share (EPS)"""
+    df["EPS"] = df["net_income"] / df["shares_outstanding"]
+    return df[["quarter", "EPS"]]
+
+data = pd.read_csv("q4_financials.csv")
+print(compute_eps(data))
+      </code></pre>
+      <aside class="notes">
+        Show how automated scripts help generate consistent and transparent analytics.
+      </aside>
+    </section>
+
+    <!-- Closing Slide -->
+    <section>
+      <h2>Thank You</h2>
+      <p class="fragment">Questions?</p>
+      <p class="fragment">Contact: <strong>23f2001371@ds.study.iitm.ac.in</strong></p>
+      <aside class="notes">
+        Wrap up by encouraging stakeholders to ask about future growth initiatives.
+      </aside>
+    </section>
+
+  </div>
+</div>
+
+<!-- Reveal.js core JS -->
+<script src="dist/reveal.js"></script>
+
+<!-- Plugins -->
+<script src="plugin/markdown/markdown.js"></script>
+<script src="plugin/highlight/highlight.js"></script>
+<script src="plugin/math/math.js"></script>
+<script src="plugin/notes/notes.js"></script>
+
+<script>
+  Reveal.initialize({
+    hash: true,
+    plugins: [ RevealMarkdown, RevealHighlight, RevealMath.KaTeX, RevealNotes ],
+    slideNumber: true
+  });
+</script>
+</body>
+</html>
